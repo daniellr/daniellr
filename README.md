@@ -2,6 +2,8 @@
 
 Co-fundador de [Sotos](https://sotos.app). Hablo de ropa, de IA y de café, y acá dejo todo lo que muestro en mis videos para trabajar con Claude. Es gratis y lo puedes usar, cambiar y compartir.
 
+¿Vienes de un video? Busca abajo el nombre que dije en el reel: cada cosa tiene su link.
+
 ## Skills
 
 Se instalan una vez y Claude las usa cuando las necesita. Viven en [daniellr/skills](https://github.com/daniellr/skills).
