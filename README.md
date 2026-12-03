@@ -25,6 +25,7 @@ Se copian y se pegan en Claude Code. Viven en [daniellr/kit](https://github.com/
 | Prompt | Para qué sirve |
 |---|---|
 | [Content OS](https://github.com/daniellr/kit/tree/main/prompts/content-os) | Claude Code te arma tu propio sistema de métricas de Instagram: ingesta diaria, dashboard privado y propuestas semanales. |
+| [Claude Wrapped](https://github.com/daniellr/kit/tree/main/claude-wrapped) | Tu año con Claude en historias, con tus datos reales. |
 
 ## Dónde más estoy
 
